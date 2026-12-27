@@ -14,7 +14,6 @@ def build_vcs_client(forge: str = "github") -> VCSClient:
     client_cls = FORGES.get(forge)
     if client_cls is None:
         raise ValueError(
-            f"Unknown VCS forge {forge!r}. "
-            f"Supported: {', '.join(sorted(FORGES))}."
+            f"Unknown VCS forge {forge!r}. Supported: {', '.join(sorted(FORGES))}."
         )
     return client_cls()
