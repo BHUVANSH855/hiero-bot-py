@@ -3,4 +3,12 @@
 import asyncio
 import time
 
-from app.vcs.github.client import GitHubClient, MAX_PAGES, _normalize_private_key
+from app.vcs.github.client import MAX_PAGES, GitHubClient, _normalize_private_key
+
+__all__ = (
+    "MAX_PAGES",
+    "GitHubClient",
+    "_normalize_private_key",
+    "asyncio",
+    "time",
+)
